@@ -1,6 +1,0 @@
-{
-	"title": "GMFM PAC3 Bridge",
-	"type": "tool",
-	"tags": ["fun", "realism"],
-	"description": "PAC3 part tree (duplicate outfit roots are detected by look signature and shown once, and duplicates already saved in a scene are cleaned up automatically), timeline proxy editing (the proxy entity is never drawn and mirrors the PAC3 part's look — sub materials, skin, bodygroups, size, colour; proxy transforms solved in the part's bone frame from the server-published proxy pose so rotated bones and ragdolls follow smoothly; hooks registered natively so load order with GMFM does not matter), scene persistence, add/delete/capture parts (auto-capturing PAC3-editor parts on edit, mapping an identical worn copy onto the saved outfit node instead of adding a duplicate, merging into an existing outfit when the 8-outfit limit is reached), a generic part property editor with drag sliders that preview changes live on the model and auto-save to the outfit, outfit migration on physics switch and server/client proxy diagnostics for objects in the GM:FM (GMFM/SPeditor) editor."
-}
